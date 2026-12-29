@@ -16,7 +16,7 @@ Polaris-Kit-Pro gathers eleven standalone native Windows tools — network fixes
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
-**⬇ [Download Polaris-Kit-Pro.exe (v5)](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/v5/Polaris-Kit-Pro.exe)** · [The 11 modules](#the-11-modules) · [Features](#features) · [Run it](#run-it) · [Build from source](#build-from-source)
+**⬇ [Download Polaris-Kit-Pro.exe (V6)](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/V6/Polaris-Kit-Pro.exe)** · [The 11 modules](#the-11-modules) · [Features](#features) · [Run it](#run-it) · [Build from source](#build-from-source)
 
 </div>
 
@@ -83,7 +83,7 @@ Each Polaris-Void utility also lives in its own repository as a small native scr
 <a name="run-it"></a>
 ## Run it
 
-1. **Download** [`Polaris-Kit-Pro.exe`](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/v5/Polaris-Kit-Pro.exe) from the **v5** release (≈20 MiB) and put it anywhere — it is portable.
+1. **Download** [`Polaris-Kit-Pro.exe`](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/V6/Polaris-Kit-Pro.exe) from the **V6** release (≈20 MiB) and put it anywhere — it is portable.
 2. **Run it** and accept the single UAC prompt.
 3. **Pick a module** from the MODULES column; read its description, or open its full README (EN/FA toggle) inside the app.
 4. **Lock a target folder** with BROWSE if the module needs one (USB Immunizer, Renamer, Tree Exporter, SHA-256 Auditor, Unpacker) — for the USB tool, pick the drive root.
@@ -171,7 +171,7 @@ STOP terminates the tool's whole process tree (including children like Robocopy 
 No. No telemetry, no update checks, no network calls — a browser opens only when you click GitHub or OPEN PROJECT.
 
 **Why is the release called v5 while the app says v1.7?**
-The GitHub release tag (v5) and the in-app edition version (v1.7, shown in the boot log) are numbered independently; the v5 release asset is the current build.
+The GitHub release tag (V6) and the in-app edition version (v1.7, shown in the boot log) are numbered independently; the v5 release asset is the current build.
 
 ## Acknowledgements
 

@@ -20,7 +20,7 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
-**⬇ [دانلود Polaris-Kit-Pro.exe (نسخهٔ v5)](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/v5/Polaris-Kit-Pro.exe)** · [هر ۱۱ ماژول](#modules-fa) · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa) · [ساخت از سورس](#build-fa)
+**⬇ [دانلود Polaris-Kit-Pro.exe (نسخهٔ V6)](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/V6/Polaris-Kit-Pro.exe)** · [هر ۱۱ ماژول](#modules-fa) · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa) · [ساخت از سورس](#build-fa)
 
 </div>
 
@@ -88,7 +88,7 @@
 <a name="run-fa"></a>
 ## اجرا
 
-۱. [`Polaris-Kit-Pro.exe`](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/v5/Polaris-Kit-Pro.exe) را از ریلیز **v5** دانلود کنید (حدود ۲۰ مگابایت) و هرجا خواستید بگذارید — پرتابل است.
+۱. [`Polaris-Kit-Pro.exe`](https://github.com/Polaris-Void/Polaris-Kit-Pro/releases/download/V6/Polaris-Kit-Pro.exe) را از ریلیز **V6** دانلود کنید (حدود ۲۰ مگابایت) و هرجا خواستید بگذارید — پرتابل است.
 ۲. اجراش کنید و تنها پرامپت UAC را تأیید کنید.
 ۳. از ستون **MODULES** ماژول را انتخاب کنید؛ توضیحش را بخوانید یا README کاملش (با کلید فارسی/انگلیسی) را داخل برنامه باز کنید.
 ۴. اگر ماژول پوشه می‌خواهد (ایمن‌ساز فلش، تغییرنام، خروجی درخت، ممیزی SHA-256، انتقال به پوشهٔ اصلی) با **BROWSE** پوشهٔ هدف را قفل کنید — برای ابزار فلش، ریشهٔ درایو را انتخاب کنید.
@@ -176,7 +176,7 @@ STOP کل درخت فرآیند ابزار را می‌بندد (از جمله �
 نه. بدون داده‌برداری، بدون بررسی به‌روزرسانی و بدون تماس شبکه‌ای — مرورگر فقط با کلیک روی GitHub یا OPEN PROJECT باز می‌شود.
 
 **چرا ریلیز v5 است ولی برنامه ۱٫۷ می‌گوید؟**
-برچسب ریلیز گیت‌هاب (v5) و نسخهٔ ویرایش داخل برنامه (۱٫۷، در لاگ بوت) جدا از هم شماره می‌خورند؛ اسِت ریلیز v5 همان ساخت فعلی است.
+برچسب ریلیز گیت‌هاب (V6) و نسخهٔ ویرایش داخل برنامه (۱٫۷، در لاگ بوت) جدا از هم شماره می‌خورند؛ اسِت ریلیز v5 همان ساخت فعلی است.
 
 ## سپاس‌گزاری
 
